@@ -1,0 +1,35 @@
+JARVIS JOB HUNTER 1.0
+=====================
+
+O que faz
+- Abre pesquisas do Indeed por área profissional.
+- Separa a pesquisa local (João Pessoa/PB) da pesquisa remota (Brasil).
+- Registra empresas, vagas, salário, telefone/e-mail públicos, link, status e data para ligar.
+- Mantém banco local SQLite no computador.
+- Exporta as candidaturas para Excel (.xlsx) e TXT.
+
+Requisitos
+- Windows 10/11
+- Python 3.10 ou superior: https://www.python.org/downloads/
+- Biblioteca para Excel: openpyxl
+
+Instalação
+1. Instale o Python e marque "Add Python to PATH".
+2. Abra o Prompt de Comando na pasta do programa.
+3. Execute: python -m pip install openpyxl
+4. Execute: python jarvis_job_hunter.py
+
+Como usar
+1. Abra "Buscar vagas".
+2. Escolha uma área e clique em "Pesquisar no Indeed".
+3. Confira cada anúncio: vínculo CLT, salário a partir de R$ 1.800, local e requisitos.
+4. Ao se candidatar, volte ao programa e clique em "Cadastrar uma vaga encontrada".
+5. Preencha os dados da empresa e o telefone empresarial divulgado publicamente.
+6. Atualize o status e a data de contato.
+7. Em "Minhas candidaturas", exporte Excel ou TXT.
+
+Dados
+O banco fica em %USERPROFILE%\JarvisJobHunter\candidaturas.db.
+O programa não envia candidaturas automaticamente, não coleta dados protegidos e não tenta contornar CAPTCHA.
+O Indeed pode alterar seus filtros e páginas; confirme as condições diretamente no anúncio.
+Telefones devem ser confirmados em fontes oficiais da empresa. Não use números pessoais não publicados.
